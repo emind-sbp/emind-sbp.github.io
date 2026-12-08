@@ -1,8 +1,8 @@
 name: Deploy to VPS
 
 on:
-  push:
-    branches: [main]
+  # Desactivado: el servidor (VPS) anterior ya no existe. Se puede ejecutar a mano si vuelve a usarse.
+  workflow_dispatch:
 
 jobs:
   deploy:
